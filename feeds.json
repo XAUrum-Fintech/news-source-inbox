@@ -1,1 +1,46 @@
-{"feeds":[]}
+{
+ "feeds": [
+  {
+   "url": "https://news.kitco.com/rss/kitconewsfeed.xml",
+   "source_name": "Kitco News",
+   "source_domain": "kitco.com",
+   "added_by": "orob-compare-agent",
+   "added_at": "2026-12-21T19:09:56Z"
+  },
+  {
+   "url": "https://news.kitco.com/rss/kitcocommentariesfeed.xml",
+   "source_name": "Kitco Commentaries",
+   "source_domain": "kitco.com",
+   "added_by": "orob-compare-agent",
+   "added_at": "2026-12-21T19:09:56Z"
+  },
+  {
+   "url": "https://www.fxstreet.com/rss/news",
+   "source_name": "FXStreet News",
+   "source_domain": "fxstreet.com",
+   "added_by": "orob-compare-agent",
+   "added_at": "2026-12-21T19:09:56Z"
+  },
+  {
+   "url": "https://www.fxstreet.com/rss/analysis",
+   "source_name": "FXStreet Analysis",
+   "source_domain": "fxstreet.com",
+   "added_by": "orob-compare-agent",
+   "added_at": "2026-12-21T19:09:56Z"
+  },
+  {
+   "url": "https://www.fxempire.com/api/v1/en/articles/rss/forecasts",
+   "source_name": "FXEmpire",
+   "source_domain": "fxempire.com",
+   "added_by": "orob-compare-agent",
+   "added_at": "2026-12-21T19:09:56Z"
+  },
+  {
+   "url": "https://www.nasdaq.com/feed/rssoutbound?category=Commodities",
+   "source_name": "Nasdaq: Commodities",
+   "source_domain": "nasdaq.com",
+   "added_by": "orob-compare-agent",
+   "added_at": "2026-12-21T19:09:56Z"
+  }
+ ]
+}
